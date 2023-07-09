@@ -3,6 +3,7 @@ Condensed Gradient Boosting
 
 Condensed Gradient Boosting - Classifier
 -----
+```
 
 :C_GradientBoostingClassifier():
 
@@ -22,4 +23,4 @@ Condensed Gradient Boosting - Classifier
 	predict_proba(X)
 		- Retruns the probabilities class labels for X
      
-
+```
